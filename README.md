@@ -5,7 +5,7 @@ This repository is **my personal reading log**: mostly books (and a few other re
 ## Resources
 | Title | Author | Focus | Notes 
 | ------ | ------ | ------ | ------ |
-| [Inside China Grand Strategy](https://www.codecademy.com/resources/docs) | Czar Vladislav | Strategy | CN grand |
+| [China's Grand Strategy ](https://www.amazon.com/Chinas-Grand-Strategy-Roadmap-Global/dp/1479804096/) |  David Denoon | Strategic Plans of PRC | Insights into China's quest to become global leader |
 
 ## Contributing
 

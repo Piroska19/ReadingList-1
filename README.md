@@ -5,7 +5,7 @@ This repository is **my personal reading log**: mostly books (and a few other re
 ## Resources
 | Title | Author | Focus | Notes 
 | ------ | ------ | ------ | ------ |
-| Dropbox | [Inside China Grand Strategy](https://www.codecademy.com/resources/docs) | Strategy | CN grand |
+| [Inside China Grand Strategy](https://www.codecademy.com/resources/docs) | Czar Vladislav | Strategy | CN grand |
 
 ## Contributing
 

@@ -1,6 +1,6 @@
 # Chinese Culture Reading List
 
-This repository is **my personal reading log**: books I’ve read while learning about Chinese culture — history, philosophy, literature, arts, and society.
+This repository is **my personal reading log**: books I’ve read while learning about Chinese culture — history, literature, arts, and society.
 
 ## Resources
 | Title | Author | Focus | Notes 
